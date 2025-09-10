@@ -1,0 +1,569 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Catamaran:wght@100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: 'Catamaran';
+    scroll-behavior: smooth;
+}
+
+
+html{
+    height: 100%;
+    width: 100%;
+}
+
+body {
+    height: 100%;
+    width: 100%;
+    position: relative;
+
+}
+
+header {
+    background: radial-gradient(rgb(79, 147, 231)20%, rgb(9, 89, 186)100%);
+    width: 100%;
+    height: 100vh;
+    position: relative;
+
+    .navtop {
+        display: flex;
+        justify-content: space-between;
+        padding: 1rem;
+
+        img {
+            margin-left: 4rem;
+        }
+
+        nav {
+            display: flex;
+            margin-right: 4rem;
+
+            a {
+                padding: 1rem;
+                text-decoration: none;
+                color: white;
+            }
+        }
+    }
+
+    .banner {
+        margin-top: 8rem;
+
+        h1,
+        h2 {
+            text-align: center;
+            color: white;
+            opacity: 0.5;
+        }
+
+        h1 {
+            font-size: 10rem;
+            color: transparent;
+            background-clip: text;
+            background-image: radial-gradient(white, rgb(0, 110, 255));
+        }
+
+        img {
+            margin: 0;
+            position: absolute;
+            left: 0;
+            top: 380px;
+            width: 100vw;
+        }
+
+        .banner-text {
+            width: 30%;
+            position: relative;
+            z-index: 3;
+            top: 100px;
+            left: 25%;
+            align-content: center;
+
+            p {
+
+                color: white;
+                font-weight: 600;
+            }
+
+            .cta {
+                margin-top: 1rem;
+                ;
+                padding: 0.5rem;
+                width: 10rem;
+                color: white;
+                font-weight: 600;
+                background-color: rgb(255, 128, 0);
+                border-radius: 0.5rem;
+                border: none;
+
+
+            }
+        }
+    }
+}
+
+main {
+    position: relative;
+    top: 300px;
+
+    #offer {
+
+        margin: auto;
+        width: 60%;
+        text-align: center;
+
+        h2,
+        p {
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            font-weight: bold;
+        }
+
+        .forfait {
+            width: 100%;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 5rem;
+
+
+            .card {
+                width: 30%;
+                height: auto;
+
+                .img_1 {
+                    background: url(./images/offer1.webp) center/contain no-repeat;
+                    height: 250px;
+                    width: 100%;
+                }
+
+                .img_2 {
+                    background: url(./images/offer2.webp) center/contain no-repeat;
+                    height: 250px;
+                    width: 100%;
+                }
+
+                .img_3 {
+                    background: url(./images/offer3.webp) center/contain no-repeat;
+                    height: 250px;
+                    width: 100%;
+                }
+
+                p {
+                    margin-top: 1rem;
+                }
+
+                .cta {
+                    margin-top: 1rem;
+                    ;
+                    padding: 0.5rem;
+                    width: 8rem;
+                    color: white;
+                    font-weight: 600;
+                    background-color: rgb(255, 128, 0);
+                    border-radius: 0.5rem;
+                    border: none;
+
+
+                }
+            }
+
+        }
+
+
+
+
+    }
+
+    #gallery {
+        width: 100%;
+        margin-top: 6rem;
+
+        .row {
+
+            display: flex;
+            flex-wrap: wrap;
+            padding: 0 4px;
+
+            .column {
+                flex: 33%;
+                max-width: 33%;
+                padding: 0 4px;
+
+                img {
+                    margin-top: 8px;
+                    vertical-align: middle;
+                    width: 100%;
+                }
+            }
+        }
+    }
+
+    #meet {
+        margin-top: 6rem;
+
+        h2 {
+            font-size: 2.5rem;
+            font-weight: 600;
+            text-align: center;
+        }
+
+        .coach {
+            margin-top: 3rem;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+
+            .card_member {
+                width: 10%;
+                height: 300px;
+
+                .member {
+                    border-radius: 50%;
+                    width: 100%;
+                    height: 65%;
+                }
+
+                .member_1 {
+                    background: url(./images/meet1.webp) center/cover no-repeat;
+                }
+
+                .member_2 {
+                    background: url(./images/meet2.webp) center/cover no-repeat;
+                }
+
+                .member_3 {
+                    background: url(./images/meet3.webp) center/cover no-repeat;
+                }
+
+                .member_4 {
+                    background: url(./images/meet4.png) center/cover no-repeat;
+                }
+
+                h4,
+                p {
+                    text-align: center;
+                    margin-top: 1rem;
+                }
+
+                h4 {
+                    font-weight: 600;
+                    font-size: 1.2rem;
+                }
+            }
+
+
+
+        }
+    }
+
+    #stats {
+        
+        background: url(./images/bandeau.webp) center/cover no-repeat;
+        width: 100%;
+        height: 800px;
+        display: flex;
+        align-items: center;
+
+        .stats_text {
+            width: 45%;
+            margin-left: 15% ;
+
+            h2{
+                font-size: 2.5rem;
+            }
+            
+            p{
+                margin-top: 3rem;
+            }
+
+            .stat {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                font-family: "Source Sans Pro", serif;
+            }
+
+            .stat-figure {
+                font-size: 3em;
+                display: flex;
+                font-weight: bold;
+                margin: 0;
+            }
+
+            .stat-caption {
+                text-align: center;
+                margin-top: 0;
+                
+            }
+            .stat-number{
+                color: rgb(255, 128, 0);
+                font-weight: bold;
+            }
+            *,
+            *:before,
+            *:after {
+                margin: 0;
+                padding: 0;
+            }
+            .text-reverse {
+            
+                background-color: var(--color-text);
+                color: var(--color-background);
+                border-radius: 2ch;
+            }
+            .flex {
+                display: flex;          
+                justify-content: space-between;
+            }
+        }
+    }
+
+    #contact{
+
+        background-color: black;
+        color: white;
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+
+        .contact{
+            width: 45%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+
+            h2{
+                
+                font-size: 3.5rem;
+
+            }
+
+            .coordo{
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 2rem;
+
+                .item{
+                    display: flex;
+                    justify-content:start;
+                    align-items: center;
+                    gap: 1rem;
+                }
+
+            .social{
+                display: flex;
+                justify-content: start;
+                gap: 2rem;
+            }
+            }
+
+
+        }
+        iframe{
+            width: 50%;
+        }
+    }
+
+    #form{
+        background-color: black;
+
+        form{
+            padding: 4rem;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+
+
+
+            input{
+                width: 20%;
+                border-radius: 0.5rem;
+            }
+
+            textarea{
+                width: 20%;
+                height: 8rem;
+                border-radius: 0.5rem;
+            }
+        }
+    }
+
+}
+
+
+@media screen and (max-width:1000px) {
+
+    header{
+
+        height: 700px;
+        .banner{
+
+            h1{
+                font-size: 3.5rem;
+            }
+
+            img{
+                width: 100%;
+                height: 400px;
+                top: 300px;
+            }
+
+            .banner-text{
+
+                top : 40%;
+                left: 10%;
+                width: 40%;
+                height: 100%;
+
+            p{
+                font-size: 0.8rem;
+            }
+
+            }
+
+        }
+    }
+
+    main{
+        top : 100px;
+
+
+        #offer{
+
+            .forfait{
+                flex-direction: column;
+                align-items: center;
+
+                .card{
+                    width: 100%;
+                    margin: 4rem 0;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    
+                }
+            }
+        }
+
+        #meet{
+
+            flex-direction: column;
+            width: 100%;
+
+            h2{
+                text-align: center;
+            }
+
+            .coach{
+                flex-direction: column;
+                align-items: center;
+
+                .card_member{
+                    width: 100%;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    
+                    .member{
+                        width: 45%;
+                    }
+                }
+            }
+        
+
+        }
+
+        #stats{
+
+
+
+            display: flex;
+            flex-direction: column;
+
+            height: 600px;
+
+            .stats_text{
+                margin: 1rem 0;
+                top: 150px;
+                width: 80%;
+                height: 100%;
+
+                h2{
+                    font-size: 1.5rem;
+                }
+
+                p{
+                    font-size: 0.8rem;
+                }
+            }
+            .stat-figure{
+                font-size: 1rem;
+            }
+
+
+        }
+
+        #testim{
+
+            margin-top: 1.5rem;
+              h2{
+                font-size: 1.5rem;
+            }
+            top:250px;
+            width: 100%;
+        }
+
+        #contact{
+
+            h2{
+                font-size: 1.5rem;
+            }
+            flex-direction: column;
+            width: 100%;
+            align-items: center;
+
+            iframe{
+                width: 100%;
+                height: 400px;
+            }
+
+            .social{
+                padding: 1rem;
+            }
+        }
+
+        #form{
+            width: 100%;
+            form{
+                width: 100%;
+
+                input , textarea{
+                    width: 80%;
+                }
+
+                textarea{
+                    height: 200px;
+                }
+                
+            }
+        }
+
+    }
+    
+}
+

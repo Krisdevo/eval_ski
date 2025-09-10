@@ -1,0 +1,432 @@
+@import url("https://fonts.googleapis.com/css2?family=Catamaran:wght@100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap");
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  font-family: "Catamaran";
+  scroll-behavior: smooth;
+}
+
+html {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  height: 100%;
+  width: 100%;
+  position: relative;
+}
+
+header {
+  background: radial-gradient(rgb(79, 147, 231) 20%, rgb(9, 89, 186) 100%);
+  width: 100%;
+  height: 100vh;
+  position: relative;
+}
+header .navtop {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem;
+}
+header .navtop img {
+  margin-left: 4rem;
+}
+header .navtop nav {
+  display: flex;
+  margin-right: 4rem;
+}
+header .navtop nav a {
+  padding: 1rem;
+  text-decoration: none;
+  color: white;
+}
+header .banner {
+  margin-top: 8rem;
+}
+header .banner h1,
+header .banner h2 {
+  text-align: center;
+  color: white;
+  opacity: 0.5;
+}
+header .banner h1 {
+  font-size: 10rem;
+  color: transparent;
+  -webkit-background-clip: text;
+          background-clip: text;
+  background-image: radial-gradient(white, rgb(0, 110, 255));
+}
+header .banner img {
+  margin: 0;
+  position: absolute;
+  left: 0;
+  top: 380px;
+  width: 100vw;
+}
+header .banner .banner-text {
+  width: 30%;
+  position: relative;
+  z-index: 3;
+  top: 100px;
+  left: 25%;
+  align-content: center;
+}
+header .banner .banner-text p {
+  color: white;
+  font-weight: 600;
+}
+header .banner .banner-text .cta {
+  margin-top: 1rem;
+  padding: 0.5rem;
+  width: 10rem;
+  color: white;
+  font-weight: 600;
+  background-color: rgb(255, 128, 0);
+  border-radius: 0.5rem;
+  border: none;
+}
+
+main {
+  position: relative;
+  top: 300px;
+}
+main #offer {
+  margin: auto;
+  width: 60%;
+  text-align: center;
+}
+main #offer h2,
+main #offer p {
+  text-align: center;
+}
+main #offer h2 {
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+main #offer .forfait {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 5rem;
+}
+main #offer .forfait .card {
+  width: 30%;
+  height: auto;
+}
+main #offer .forfait .card .img_1 {
+  background: url(./images/offer1.webp) center/contain no-repeat;
+  height: 250px;
+  width: 100%;
+}
+main #offer .forfait .card .img_2 {
+  background: url(./images/offer2.webp) center/contain no-repeat;
+  height: 250px;
+  width: 100%;
+}
+main #offer .forfait .card .img_3 {
+  background: url(./images/offer3.webp) center/contain no-repeat;
+  height: 250px;
+  width: 100%;
+}
+main #offer .forfait .card p {
+  margin-top: 1rem;
+}
+main #offer .forfait .card .cta {
+  margin-top: 1rem;
+  padding: 0.5rem;
+  width: 8rem;
+  color: white;
+  font-weight: 600;
+  background-color: rgb(255, 128, 0);
+  border-radius: 0.5rem;
+  border: none;
+}
+main #gallery {
+  width: 100%;
+  margin-top: 6rem;
+}
+main #gallery .row {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0 4px;
+}
+main #gallery .row .column {
+  flex: 33%;
+  max-width: 33%;
+  padding: 0 4px;
+}
+main #gallery .row .column img {
+  margin-top: 8px;
+  vertical-align: middle;
+  width: 100%;
+}
+main #meet {
+  margin-top: 6rem;
+}
+main #meet h2 {
+  font-size: 2.5rem;
+  font-weight: 600;
+  text-align: center;
+}
+main #meet .coach {
+  margin-top: 3rem;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+main #meet .coach .card_member {
+  width: 10%;
+  height: 300px;
+}
+main #meet .coach .card_member .member {
+  border-radius: 50%;
+  width: 100%;
+  height: 65%;
+}
+main #meet .coach .card_member .member_1 {
+  background: url(./images/meet1.webp) center/cover no-repeat;
+}
+main #meet .coach .card_member .member_2 {
+  background: url(./images/meet2.webp) center/cover no-repeat;
+}
+main #meet .coach .card_member .member_3 {
+  background: url(./images/meet3.webp) center/cover no-repeat;
+}
+main #meet .coach .card_member .member_4 {
+  background: url(./images/meet4.png) center/cover no-repeat;
+}
+main #meet .coach .card_member h4,
+main #meet .coach .card_member p {
+  text-align: center;
+  margin-top: 1rem;
+}
+main #meet .coach .card_member h4 {
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+main #stats {
+  background: url(./images/bandeau.webp) center/cover no-repeat;
+  width: 100%;
+  height: 800px;
+  display: flex;
+  align-items: center;
+}
+main #stats .stats_text {
+  width: 45%;
+  margin-left: 15%;
+}
+main #stats .stats_text h2 {
+  font-size: 2.5rem;
+}
+main #stats .stats_text p {
+  margin-top: 3rem;
+}
+main #stats .stats_text .stat {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: "Source Sans Pro", serif;
+}
+main #stats .stats_text .stat-figure {
+  font-size: 3em;
+  display: flex;
+  font-weight: bold;
+  margin: 0;
+}
+main #stats .stats_text .stat-caption {
+  text-align: center;
+  margin-top: 0;
+}
+main #stats .stats_text .stat-number {
+  color: rgb(255, 128, 0);
+  font-weight: bold;
+}
+main #stats .stats_text *,
+main #stats .stats_text *:before,
+main #stats .stats_text *:after {
+  margin: 0;
+  padding: 0;
+}
+main #stats .stats_text .text-reverse {
+  background-color: var(--color-text);
+  color: var(--color-background);
+  border-radius: 2ch;
+}
+main #stats .stats_text .flex {
+  display: flex;
+  justify-content: space-between;
+}
+main #contact {
+  background-color: black;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+main #contact .contact {
+  width: 45%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+main #contact .contact h2 {
+  font-size: 3.5rem;
+}
+main #contact .contact .coordo {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2rem;
+}
+main #contact .contact .coordo .item {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 1rem;
+}
+main #contact .contact .coordo .social {
+  display: flex;
+  justify-content: start;
+  gap: 2rem;
+}
+main #contact iframe {
+  width: 50%;
+}
+main #form {
+  background-color: black;
+}
+main #form form {
+  padding: 4rem;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+main #form form input {
+  width: 20%;
+  border-radius: 0.5rem;
+}
+main #form form textarea {
+  width: 20%;
+  height: 8rem;
+  border-radius: 0.5rem;
+}
+
+@media screen and (max-width: 1000px) {
+  header {
+    height: 700px;
+  }
+  header .banner h1 {
+    font-size: 3.5rem;
+  }
+  header .banner img {
+    width: 100%;
+    height: 400px;
+    top: 300px;
+  }
+  header .banner .banner-text {
+    top: 40%;
+    left: 10%;
+    width: 40%;
+    height: 100%;
+  }
+  header .banner .banner-text p {
+    font-size: 0.8rem;
+  }
+  main {
+    top: 100px;
+  }
+  main #offer .forfait {
+    flex-direction: column;
+    align-items: center;
+  }
+  main #offer .forfait .card {
+    width: 100%;
+    margin: 4rem 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  main #meet {
+    flex-direction: column;
+    width: 100%;
+  }
+  main #meet h2 {
+    text-align: center;
+  }
+  main #meet .coach {
+    flex-direction: column;
+    align-items: center;
+  }
+  main #meet .coach .card_member {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  main #meet .coach .card_member .member {
+    width: 45%;
+  }
+  main #stats {
+    display: flex;
+    flex-direction: column;
+    height: 600px;
+  }
+  main #stats .stats_text {
+    margin: 1rem 0;
+    top: 150px;
+    width: 80%;
+    height: 100%;
+  }
+  main #stats .stats_text h2 {
+    font-size: 1.5rem;
+  }
+  main #stats .stats_text p {
+    font-size: 0.8rem;
+  }
+  main #stats .stat-figure {
+    font-size: 1rem;
+  }
+  main #testim {
+    margin-top: 1.5rem;
+    top: 250px;
+    width: 100%;
+  }
+  main #testim h2 {
+    font-size: 1.5rem;
+  }
+  main #contact {
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+  }
+  main #contact h2 {
+    font-size: 1.5rem;
+  }
+  main #contact iframe {
+    width: 100%;
+    height: 400px;
+  }
+  main #contact .social {
+    padding: 1rem;
+  }
+  main #form {
+    width: 100%;
+  }
+  main #form form {
+    width: 100%;
+  }
+  main #form form input, main #form form textarea {
+    width: 80%;
+  }
+  main #form form textarea {
+    height: 200px;
+  }
+}
